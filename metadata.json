@@ -1,0 +1,6 @@
+{
+  "name": "Plateforme de Recrutement",
+  "description": "Une plateforme de recrutement simple, rapide et professionnelle reliant les entreprises et les chercheurs d'emploi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
